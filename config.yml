@@ -7,7 +7,7 @@ configure_osx: true
 configure_oh_my_zsh: true
 
 configure_iterm: true
-configure_asdf: true
+configure_mise: true
 configure_claude: true
 
 claude_config_repo: git@github.com:blimmer/claude-config.git
@@ -29,7 +29,6 @@ dotfiles_repo_version: main
 dotfiles_repo_accept_hostkey: false
 dotfiles_repo_local_destination: ~/.dotfiles
 dotfiles_files:
-  - .asdfrc
   - .gitconfig
   - .gitignore_global
   - .tool-versions
@@ -38,7 +37,6 @@ dotfiles_files:
 homebrew_installed_packages:
   - ack
   - actionlint
-  - asdf
   - awscli
   - bash
   - bat
@@ -68,6 +66,7 @@ homebrew_installed_packages:
   - lefthook
   - make
   - mermaid-cli
+  - mise
   - mkcert
   - ocrmypdf
   - openssl
@@ -137,14 +136,6 @@ homebrew_cask_apps:
   - warp
   - zed
   - zoom
-
-asdf_plugins:
-  - nodejs
-  - ruby
-  - terraform
-  - bun
-  - python
-  - just
 
 # General UI/UX
 macos_defaults:

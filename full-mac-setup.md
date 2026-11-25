@@ -24,7 +24,7 @@ place.
    ansible-playbook main.yml --ask-become-pass
    ```
 
-   This installs Homebrew packages, casks, dotfiles, asdf, the Dock layout,
+   This installs Homebrew packages, casks, dotfiles, mise tools, the Dock layout,
    and macOS settings. The Claude config step detects that GitHub SSH auth
    isn't set up yet, prints a warning, and skips itself — that's expected on
    the first run.
@@ -81,5 +81,5 @@ place.
 - Nothing in the playbook uninstalls software; it only ensures listed items
   are present.
 - `config.yml` is the single source of truth for packages, casks, taps,
-  asdf plugins, uv tools, and the Dock. When installing something new that
+  uv tools, and the Dock. When installing something new that
   should survive a machine move, add it there too.

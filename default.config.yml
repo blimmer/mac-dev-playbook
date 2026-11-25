@@ -4,7 +4,7 @@ configure_terminal: true
 configure_osx: true
 configure_oh_my_zsh: false
 configure_iterm: false
-configure_asdf: false
+configure_mise: false
 configure_claude: false
 uv_tools: []
 configure_repos: false

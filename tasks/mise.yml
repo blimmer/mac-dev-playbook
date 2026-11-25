@@ -1,0 +1,13 @@
+---
+- name: Check for missing mise tools
+  command: mise ls --missing --current
+  args:
+    chdir: "{{ ansible_facts.env.HOME }}"
+  register: mise_missing
+  changed_when: false
+
+- name: Install mise tools
+  command: mise install --yes
+  args:
+    chdir: "{{ ansible_facts.env.HOME }}"
+  when: mise_missing.stdout | trim | length > 0

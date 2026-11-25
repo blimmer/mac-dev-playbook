@@ -68,8 +68,8 @@
     - import_tasks: tasks/extra-packages.yml
       tags: ['extra-packages']
 
-    - import_tasks: tasks/asdf.yml
-      when: configure_asdf
+    - import_tasks: tasks/mise.yml
+      when: configure_mise
 
     - import_tasks: tasks/github-ssh-check.yml
       when: configure_claude or configure_repos
