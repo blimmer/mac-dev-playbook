@@ -37,18 +37,15 @@ dotfiles_files:
 homebrew_installed_packages:
   - ack
   - actionlint
+  - aws-vault
   - awscli
   - bash
-  - bat
-  - bats-core
-  - circleci
   - contextbridge/tap/aether
   - coreutils
   - curl
   - fd
   - ffmpeg
   - findutils
-  - gemini-cli
   - gh
   - git
   - git-crypt
@@ -73,11 +70,13 @@ homebrew_installed_packages:
   - pandoc
   - pinact
   - pipx
+  - playwright-cli
   - pngcrush
   - pre-commit
   - python3
   - rclone
   - readline
+  - ripgrep
   - rsync
   - ruby-build
   - s3cmd
@@ -106,25 +105,24 @@ homebrew_cask_apps:
   - 1password
   - 1password-cli
   - antigravity-cli
-  - aws-vault-binary
   - brave-browser
   - chatgpt
   - claude
   - codex
+  - conductor
   - contextbridge/tap/cli@alpha
-  - cursor
   - docker-desktop
   - firefox@beta
   - font-menlo-for-powerline
   - gcloud-cli
   - github
   - google-chrome
+  - handy
   - imageoptim
   - istat-menus
   - iterm2
   - keepingyouawake
   # - logi-options+
-  - loom
   - netnewswire
   - obsidian
   - pastebot
@@ -133,9 +131,12 @@ homebrew_cask_apps:
   - slack
   - spotify
   - tailscale-app
-  - warp
   - zed
   - zoom
+
+mas_installed_apps:
+  - id: 497799835
+    name: Xcode
 
 # General UI/UX
 macos_defaults:
@@ -359,29 +360,29 @@ dockitems_persist:
   - name: Firefox
     path: "/Applications/Firefox.app"
     pos: 1
+  - name: Conductor
+    path: "/Applications/Conductor.app"
+    pos: 2
   - name: Messages
     path: "/System/Applications/Messages.app"
-    pos: 2
+    pos: 3
   - name: Zed
     path: "/Applications/Zed.app"
-    pos: 3
+    pos: 4
   - name: Slack
     path: "/Applications/Slack.app"
-    pos: 4
+    pos: 5
   - name: Spotify
     path: "/Applications/Spotify.app"
-    pos: 5
+    pos: 6
   - name: NetNewsWire
     path: "/Applications/NetNewsWire.app"
-    pos: 6
+    pos: 7
   - name: Claude
     path: "/Applications/Claude.app"
-    pos: 7
+    pos: 8
   - name: ChatGPT
     path: "/Applications/ChatGPT.app"
-    pos: 8
-  - name: Warp
-    path: "/Applications/Warp.app"
     pos: 9
   - name: iTerm
     path: "/Applications/iTerm.app"
